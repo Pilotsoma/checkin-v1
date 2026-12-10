@@ -2,18 +2,15 @@
   "_help": "Every word of the app's interface lives here. Edit the text on the right side of the colon. Keep {name}-style placeholders exactly as they are.",
   "app": {
     "name": "Check-In",
-    "tagline": "A quiet place to check in with yourself.",
     "heartA11y": "The Check-In heart"
   },
   "common": {
     "back": "Back",
     "next": "Next",
-    "continue": "Continue",
     "done": "Done",
     "skip": "Skip",
     "cancel": "Cancel",
     "close": "Close",
-    "notNow": "Not now",
     "delete": "Delete",
     "draftTag": "Draft content",
     "minutes": "{n} min",
@@ -32,7 +29,7 @@
     "welcomeLine": "A quiet place to check in with yourself.",
     "howTitle": "Two ways in.",
     "howVentTitle": "Vent",
-    "howVent": "Type out whatever's going on. No advice, no fixing. Just somewhere to put it.",
+    "howVent": "Type out whatever's going on. You get short, kind replies our team wrote ahead of time. No one reads what you type.",
     "howTherapyTitle": "Try something",
     "howTherapy": "Pick what you're dealing with and try a short exercise that tends to help, like slow breathing or grounding.",
     "honestTitle": "The honest part.",
@@ -58,7 +55,7 @@
     "recent": "Recent",
     "goTos": "Your go-tos",
     "oneSlowMinute": "One slow minute",
-    "oneSlowMinuteHint": "If you only have a second.",
+    "oneSlowMinuteHint": "If you only have a minute",
     "saved": "Saved",
     "settings": "Settings",
     "ventSaved": "Vent",
@@ -79,11 +76,10 @@
     },
     "modeTitle": "What would help right now?",
     "ventTitle": "Vent",
-    "ventBody": "Get it out. Someone's listening, no advice.",
+    "ventBody": "Get it out. No advice, no fixing.",
     "therapyTitle": "Try something",
     "therapyBody": "A short exercise for what you're feeling.",
     "start": "Start",
-    "selectedA11y": "selected",
     "stepA11y": "Step {n} of 3"
   },
   "vent": {
@@ -114,7 +110,6 @@
   "therapy": {
     "title": "A few things that might help.",
     "subtitle": "Short, simple, and you can stop any time.",
-    "none": "Nothing here fits that just yet. Here's one that helps most people.",
     "favorite": "Save to your go-tos",
     "unfavorite": "Remove from your go-tos",
     "cardA11y": "{title}, {type}, {duration}",
@@ -133,7 +128,6 @@
     "end": "End",
     "endA11y": "End the exercise",
     "next": "Next",
-    "begin": "Begin",
     "phase": {
       "in": "breathe in",
       "hold": "hold",
@@ -159,17 +153,16 @@
     "betterReply": "Good. Come back whenever.",
     "sameReply": "That's okay. Sometimes it takes a few tries.",
     "worseReply": "Thanks for telling me. If it's getting heavier, talking to someone can really help.",
-    "home": "Back home",
-    "another": "Try another"
+    "home": "Back home"
   },
   "saved": {
     "title": "Saved",
-    "subtitle": "Only on this phone.",
+    "subtitle": "Only on this phone. You can delete anything, any time.",
     "empty": "Nothing here yet. Vents you save and exercises you finish will show up here.",
     "vent": "Vent",
     "exercise": "Exercise",
     "deleteA11y": "Delete this",
-    "deleteHint": "Long-press an item to delete it.",
+    "deleteHint": "Long-press to delete.",
     "confirmTitle": "Delete this?",
     "confirmBody": "It'll be gone from this phone for good.",
     "felt": {
@@ -196,8 +189,7 @@
     "deleteAllHint": "Removes your name, saved vents, history and settings.",
     "deleteConfirmTitle": "Delete everything?",
     "deleteConfirmBody": "This clears everything Check-In has saved on this phone. It can't be undone.",
-    "deleteConfirm": "Delete everything",
-    "deleted": "Done. Everything's cleared."
+    "deleteConfirm": "Delete everything"
   },
   "about": {
     "title": "About Check-In",

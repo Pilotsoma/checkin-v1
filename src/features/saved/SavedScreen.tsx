@@ -33,7 +33,7 @@ export function SavedScreen() {
             </Text>
           </FadeInRise>
           <FadeInRise index={1}>
-            <Text color="textSoft">{history.length ? copy.saved.deleteHint : copy.saved.subtitle}</Text>
+            <Text color="textSoft">{copy.saved.subtitle}</Text>
           </FadeInRise>
         </View>
 

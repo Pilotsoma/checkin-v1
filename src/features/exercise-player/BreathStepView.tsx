@@ -167,15 +167,12 @@ function BoxVisual({
     const p = pointOn(edge.value, progress.value);
     return { cx: p.x, cy: p.y };
   });
-  // Reduce Motion: no travelling dot; the square's inner fill grows and fades with the breath instead.
-  const innerStyle = useAnimatedStyle(() => ({
-    opacity: 0.25 + level.value * 0.5,
-    transform: [{ scale: 0.55 + level.value * 0.4 }],
-  }));
+  // Reduce Motion: no travelling dot. The square fills with sky as you breathe in,
+  // stays full on the hold, and empties as you breathe out. Nothing moves.
+  const innerStyle = useAnimatedStyle(() => ({ opacity: 0.06 + level.value * 0.42 }));
 
   return (
     <View style={{ width: SIZE, height: SIZE }}>
-      {reduced ? <Animated.View style={[s.inner, innerStyle]} /> : null}
       <Svg width={SIZE} height={SIZE} style={StyleSheet.absoluteFill}>
         <Defs>
           <RadialGradient id={glowId} cx="50%" cy="50%" r="50%">
@@ -206,6 +203,7 @@ function BoxVisual({
           </>
         ) : null}
       </Svg>
+      {reduced ? <Animated.View style={[s.inner, innerStyle]} pointerEvents="none" /> : null}
       <View style={s.boxLabel} accessibilityLiveRegion="polite">
         <CrossfadeText text={label} variant="heading" />
         <Text variant="caption" color="textSoft" align="center">
@@ -220,11 +218,13 @@ function BoxVisual({
 
 function HeartVisual({ level }: { level: SharedValue<number> }) {
   const s = useStyles(styles);
-  const heart = useAnimatedStyle(() => ({ transform: [{ scale: 0.8 + level.value * 0.32 }] }));
+  const reduced = useReducedMotion();
+  // Reduce Motion: the heart holds still and only the ring behind it brightens and dims.
+  const heart = useAnimatedStyle(() => ({ transform: reduced ? [] : [{ scale: 0.8 + level.value * 0.32 }] }));
   // a quiet ring that widens with the breath, so the pace reads even at a glance
   const ring = useAnimatedStyle(() => ({
-    opacity: 0.25 + level.value * 0.45,
-    transform: [{ scale: 0.72 + level.value * 0.36 }],
+    opacity: reduced ? 0.15 + level.value * 0.75 : 0.25 + level.value * 0.45,
+    transform: reduced ? [] : [{ scale: 0.72 + level.value * 0.36 }],
   }));
   return (
     <View style={s.heartWrap}>
@@ -242,11 +242,11 @@ const styles = (t: Theme) =>
     visual: { alignItems: 'center', justifyContent: 'center', minHeight: SIZE },
     inner: {
       position: 'absolute',
-      left: PAD,
-      top: PAD,
-      width: SIDE,
-      height: SIDE,
-      borderRadius: R,
+      left: PAD + 6,
+      top: PAD + 6,
+      width: SIDE - 12,
+      height: SIDE - 12,
+      borderRadius: R - 6,
       backgroundColor: t.colors.accent,
     },
     boxLabel: { ...StyleSheet.absoluteFill, alignItems: 'center', justifyContent: 'center', gap: t.spacing.xxs },

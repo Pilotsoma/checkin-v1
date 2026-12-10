@@ -5,7 +5,7 @@ import { StatusBar } from 'expo-status-bar';
 import * as SystemUI from 'expo-system-ui';
 import { useEffect } from 'react';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
-import { useReducedMotion } from 'react-native-reanimated';
+import { ReducedMotionConfig, ReduceMotion, useReducedMotion } from 'react-native-reanimated';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { ContentErrors } from '@/components/ContentErrors';
@@ -20,6 +20,13 @@ SplashScreen.preventAutoHideAsync().catch(() => {});
 export default function RootLayout() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
+      {/*
+        Reduce Motion is handled inside each component: movement (rises, drifts,
+        springs, scaling) is swapped for plain fades, and the breathing pacer
+        fades instead of moving. Reanimated would otherwise skip every animation,
+        fades included, so the pacer would freeze.
+      */}
+      <ReducedMotionConfig mode={ReduceMotion.Never} />
       <SafeAreaProvider>
         <AppStoreProvider>
           <ThemeProvider>
