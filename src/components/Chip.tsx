@@ -34,7 +34,10 @@ export function Chip({ label, selected, onToggle, hint }: Props) {
   useEffect(() => {
     on.value = withTiming(selected ? 1 : 0, { duration: t.motion.duration.tap });
     if (selected && !reduced) {
-      bump.value = withSequence(withTiming(1.04, { duration: t.motion.duration.tap / 2 }), withSpring(1, t.motion.spring));
+      bump.value = withSequence(
+        withTiming(1.04, { duration: t.motion.duration.tap / 2 }),
+        withSpring(1, t.motion.spring),
+      );
     }
   }, [selected, reduced, on, bump, t]);
 

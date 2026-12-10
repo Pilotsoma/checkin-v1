@@ -69,7 +69,8 @@ for (const { file, data } of exerciseFiles) {
 function dupes(ids: string[]) {
   return ids.filter((x, i) => ids.indexOf(x) !== i);
 }
-for (const d of dupes(situations.map((s) => s.id))) contentErrors.push(`content/situations.json: id "${d}" is used twice`);
+for (const d of dupes(situations.map((s) => s.id)))
+  contentErrors.push(`content/situations.json: id "${d}" is used twice`);
 for (const d of dupes(ventResponses.map((r) => r.id)))
   contentErrors.push(`content/vent/responses.json: id "${d}" is used twice`);
 for (const d of dupes(allExercises.map((e) => e.id))) contentErrors.push(`content/exercises: id "${d}" is used twice`);
@@ -90,7 +91,9 @@ for (const p of crisis.patterns ?? []) {
   try {
     new RegExp(p);
   } catch {
-    contentErrors.push(`content/safety/crisis-phrases.json: pattern ${JSON.stringify(p)} isn't a valid regular expression`);
+    contentErrors.push(
+      `content/safety/crisis-phrases.json: pattern ${JSON.stringify(p)} isn't a valid regular expression`,
+    );
   }
 }
 

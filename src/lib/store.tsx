@@ -113,7 +113,17 @@ export function AppStoreProvider({ children }: { children: ReactNode }) {
       toggleFavorite,
       deleteEverything,
     }),
-    [state, ready, updateSettings, saveVent, logExercise, updateHistoryItem, removeHistoryItem, toggleFavorite, deleteEverything],
+    [
+      state,
+      ready,
+      updateSettings,
+      saveVent,
+      logExercise,
+      updateHistoryItem,
+      removeHistoryItem,
+      toggleFavorite,
+      deleteEverything,
+    ],
   );
 
   return <StoreContext.Provider value={value}>{children}</StoreContext.Provider>;

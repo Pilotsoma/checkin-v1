@@ -75,7 +75,12 @@ export function HomeScreen() {
             <Text variant="overline" color="textSoft" accessibilityRole="header">
               {copy.home.recent.toUpperCase()}
             </Text>
-            <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={s.recentRow} style={s.bleed}>
+            <ScrollView
+              horizontal
+              showsHorizontalScrollIndicator={false}
+              contentContainerStyle={s.recentRow}
+              style={s.bleed}
+            >
               {recent.map((item) => (
                 <RecentCard key={item.id} item={item} />
               ))}

@@ -35,7 +35,19 @@ export default function StyleguideRoute() {
   );
 }
 
-const variants: TextVariant[] = ['display', 'title', 'heading', 'reply', 'lead', 'body', 'bodyStrong', 'writing', 'label', 'small', 'caption'];
+const variants: TextVariant[] = [
+  'display',
+  'title',
+  'heading',
+  'reply',
+  'lead',
+  'body',
+  'bodyStrong',
+  'writing',
+  'label',
+  'small',
+  'caption',
+];
 
 function Styleguide({ scheme, toggle }: { scheme: ColorScheme; toggle: () => void }) {
   const t = useTheme();

@@ -1,10 +1,3 @@
-import { Screen } from '@/components/Screen';
-import { Text } from '@/components/Text';
+import { VentScreen } from '@/features/vent/VentScreen';
 
-export default function Placeholder() {
-  return (
-    <Screen back>
-      <Text variant="title">vent</Text>
-    </Screen>
-  );
-}
+export default VentScreen;

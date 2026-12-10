@@ -135,7 +135,12 @@ function Welcome() {
 
   return (
     <View style={s.welcome}>
-      <Animated.View style={[s.heart, heartFade]} accessible accessibilityRole="image" accessibilityLabel={copy.app.heartA11y}>
+      <Animated.View
+        style={[s.heart, heartFade]}
+        accessible
+        accessibilityRole="image"
+        accessibilityLabel={copy.app.heartA11y}
+      >
         <HeartMark size={128} draw={draw} fill={fillP} />
       </Animated.View>
       <FadeInRise delay={reduced ? 200 : 1450}>

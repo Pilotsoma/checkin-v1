@@ -26,7 +26,9 @@ export function HeavinessScreen() {
   const level = useSharedValue(0.12 + ((heaviness - 1) / 4) * 0.8);
   useEffect(() => {
     const target = 0.12 + ((heaviness - 1) / 4) * 0.8;
-    level.value = reduced ? withTiming(target, { duration: t.motion.duration.enter }) : withSpring(target, t.motion.spring);
+    level.value = reduced
+      ? withTiming(target, { duration: t.motion.duration.enter })
+      : withSpring(target, t.motion.spring);
   }, [heaviness, level, reduced, t]);
 
   return (

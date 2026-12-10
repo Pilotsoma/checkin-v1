@@ -2,7 +2,7 @@ import { createCrisisMatcher, detectCrisis, normalize } from '../crisis';
 
 describe('normalize', () => {
   test('lowercases, drops apostrophes and punctuation', () => {
-    expect(normalize("I DON’T want to... be here!!")).toBe('i dont want to be here');
+    expect(normalize('I DON’T want to... be here!!')).toBe('i dont want to be here');
     expect(normalize('self-harm')).toBe('self harm');
   });
 });

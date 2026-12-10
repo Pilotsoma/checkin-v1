@@ -1,7 +1,15 @@
 import { router } from 'expo-router';
 import { ArrowLeft } from 'lucide-react-native';
 import type { ReactNode } from 'react';
-import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
+import {
+  KeyboardAvoidingView,
+  Platform,
+  ScrollView,
+  StyleSheet,
+  View,
+  type StyleProp,
+  type ViewStyle,
+} from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { copy } from '@/lib/copy';
@@ -44,9 +52,7 @@ export function Screen({
 
   const onBack = typeof back === 'function' ? back : () => (router.canGoBack() ? router.back() : router.replace('/'));
 
-  const body = (
-    <View style={[s.column, contentStyle]}>{children}</View>
-  );
+  const body = <View style={[s.column, contentStyle]}>{children}</View>;
 
   return (
     <KeyboardAvoidingView

@@ -10,7 +10,8 @@
     "web": "expo start --web",
     "test": "jest",
     "typecheck": "tsc --noEmit",
-    "validate-content": "jest content"
+    "validate-content": "jest content",
+    "format": "prettier --write ."
   },
   "dependencies": {
     "@expo-google-fonts/figtree": "^0.4.1",
@@ -44,6 +45,7 @@
     "@types/react": "~19.3.0",
     "jest": "^30.5.2",
     "jest-expo": "^58.0.16",
+    "prettier": "^3.10.2",
     "typescript": "~6.0.3"
   }
 }

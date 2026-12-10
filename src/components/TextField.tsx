@@ -40,6 +40,9 @@ const styles = (t: Theme) =>
       borderWidth: t.borderWidth.strong,
       borderColor: t.colors.line,
       backgroundColor: t.colors.surface,
+      // the border firms up on focus instead of the browser's outline
+      outlineStyle: 'solid',
+      outlineWidth: 0,
     },
     focused: { borderColor: t.colors.lineStrong },
   });
