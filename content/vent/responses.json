@@ -1,0 +1,451 @@
+{
+  "_help": "Replies shown in Vent mode. Write them like a kind friend texting back: short, lowercase is fine, no advice, no exclamation marks. 'tone' is one of: acknowledge, validate, stay-with-you, invite-more. 'tags' (optional) are situation ids from situations.json; tagged replies are preferred when the person picked that situation. Leave tags empty [] for replies that fit anything. Ids must be unique.",
+  "reviewStatus": "draft",
+  "reviewedBy": null,
+  "responses": [
+    {
+      "id": "ack-01",
+      "text": "ugh, that's a lot.",
+      "tone": "acknowledge",
+      "tags": []
+    },
+    {
+      "id": "ack-02",
+      "text": "that sounds exhausting.",
+      "tone": "acknowledge",
+      "tags": []
+    },
+    {
+      "id": "ack-03",
+      "text": "i'm really sorry that happened.",
+      "tone": "acknowledge",
+      "tags": []
+    },
+    {
+      "id": "ack-04",
+      "text": "oof. yeah.",
+      "tone": "acknowledge",
+      "tags": []
+    },
+    {
+      "id": "ack-05",
+      "text": "that's so much to carry at once.",
+      "tone": "acknowledge",
+      "tags": []
+    },
+    {
+      "id": "ack-06",
+      "text": "wow. that's heavy.",
+      "tone": "acknowledge",
+      "tags": []
+    },
+    {
+      "id": "ack-07",
+      "text": "okay. that's real.",
+      "tone": "acknowledge",
+      "tags": []
+    },
+    {
+      "id": "ack-08",
+      "text": "i hear you.",
+      "tone": "acknowledge",
+      "tags": []
+    },
+    {
+      "id": "ack-09",
+      "text": "that sounds really hard.",
+      "tone": "acknowledge",
+      "tags": []
+    },
+    {
+      "id": "ack-10",
+      "text": "that's not a small thing.",
+      "tone": "acknowledge",
+      "tags": []
+    },
+    {
+      "id": "ack-11",
+      "text": "man. that's rough.",
+      "tone": "acknowledge",
+      "tags": []
+    },
+    {
+      "id": "ack-12",
+      "text": "that sounds like a really long day.",
+      "tone": "acknowledge",
+      "tags": []
+    },
+    {
+      "id": "ack-13",
+      "text": "too much due at once is genuinely brutal.",
+      "tone": "acknowledge",
+      "tags": [
+        "school-stress"
+      ]
+    },
+    {
+      "id": "ack-14",
+      "text": "grades can feel like they're about your whole future. that's a lot of weight.",
+      "tone": "acknowledge",
+      "tags": [
+        "school-stress"
+      ]
+    },
+    {
+      "id": "ack-15",
+      "text": "friend stuff hits different. it gets under your skin.",
+      "tone": "acknowledge",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "ack-16",
+      "text": "being left out stings, even when you try to shrug it off.",
+      "tone": "acknowledge",
+      "tags": [
+        "friends",
+        "lonely"
+      ]
+    },
+    {
+      "id": "ack-17",
+      "text": "home stuff is hard because you can't just leave it.",
+      "tone": "acknowledge",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "ack-18",
+      "text": "that sounds like a lot of pressure coming from people who matter to you.",
+      "tone": "acknowledge",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "ack-19",
+      "text": "that wired, can't-switch-off feeling is the worst.",
+      "tone": "acknowledge",
+      "tags": [
+        "cant-sleep",
+        "anxious"
+      ]
+    },
+    {
+      "id": "val-01",
+      "text": "yeah, that would get to me too.",
+      "tone": "validate",
+      "tags": []
+    },
+    {
+      "id": "val-02",
+      "text": "honestly that makes total sense.",
+      "tone": "validate",
+      "tags": []
+    },
+    {
+      "id": "val-03",
+      "text": "anyone would feel that way.",
+      "tone": "validate",
+      "tags": []
+    },
+    {
+      "id": "val-04",
+      "text": "you're not overreacting.",
+      "tone": "validate",
+      "tags": []
+    },
+    {
+      "id": "val-05",
+      "text": "of course you're upset. that's a normal reaction.",
+      "tone": "validate",
+      "tags": []
+    },
+    {
+      "id": "val-06",
+      "text": "it makes sense that you're tired of it.",
+      "tone": "validate",
+      "tags": []
+    },
+    {
+      "id": "val-07",
+      "text": "you're allowed to feel this way about it.",
+      "tone": "validate",
+      "tags": []
+    },
+    {
+      "id": "val-08",
+      "text": "that would mess with anybody's head.",
+      "tone": "validate",
+      "tags": []
+    },
+    {
+      "id": "val-09",
+      "text": "it's okay that it hurts.",
+      "tone": "validate",
+      "tags": []
+    },
+    {
+      "id": "val-10",
+      "text": "you don't have to have it all figured out.",
+      "tone": "validate",
+      "tags": []
+    },
+    {
+      "id": "val-11",
+      "text": "feeling stuck about it doesn't mean you're doing something wrong.",
+      "tone": "validate",
+      "tags": []
+    },
+    {
+      "id": "val-12",
+      "text": "it's okay to be mad about that.",
+      "tone": "validate",
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "val-13",
+      "text": "being angry about that is fair.",
+      "tone": "validate",
+      "tags": [
+        "angry",
+        "family",
+        "friends"
+      ]
+    },
+    {
+      "id": "val-14",
+      "text": "a racing brain isn't a character flaw. it's just loud right now.",
+      "tone": "validate",
+      "tags": [
+        "anxious"
+      ]
+    },
+    {
+      "id": "val-15",
+      "text": "feeling flat like that is real, even if you can't explain why.",
+      "tone": "validate",
+      "tags": [
+        "down"
+      ]
+    },
+    {
+      "id": "val-16",
+      "text": "wanting someone to actually get it isn't too much to ask.",
+      "tone": "validate",
+      "tags": [
+        "lonely"
+      ]
+    },
+    {
+      "id": "val-17",
+      "text": "you can love people and still be really frustrated with them.",
+      "tone": "validate",
+      "tags": [
+        "family",
+        "friends"
+      ]
+    },
+    {
+      "id": "val-18",
+      "text": "one bad grade doesn't get to decide who you are.",
+      "tone": "validate",
+      "tags": [
+        "school-stress"
+      ]
+    },
+    {
+      "id": "val-19",
+      "text": "it's hard to sleep when your mind won't let anything go.",
+      "tone": "validate",
+      "tags": [
+        "cant-sleep"
+      ]
+    },
+    {
+      "id": "stay-01",
+      "text": "keep going, i'm listening.",
+      "tone": "stay-with-you",
+      "tags": []
+    },
+    {
+      "id": "stay-02",
+      "text": "i'm here.",
+      "tone": "stay-with-you",
+      "tags": []
+    },
+    {
+      "id": "stay-03",
+      "text": "i'm not going anywhere.",
+      "tone": "stay-with-you",
+      "tags": []
+    },
+    {
+      "id": "stay-04",
+      "text": "take your time.",
+      "tone": "stay-with-you",
+      "tags": []
+    },
+    {
+      "id": "stay-05",
+      "text": "no rush. i'm still here.",
+      "tone": "stay-with-you",
+      "tags": []
+    },
+    {
+      "id": "stay-06",
+      "text": "you don't have to make it sound neat.",
+      "tone": "stay-with-you",
+      "tags": []
+    },
+    {
+      "id": "stay-07",
+      "text": "still here with you.",
+      "tone": "stay-with-you",
+      "tags": []
+    },
+    {
+      "id": "stay-08",
+      "text": "say as much or as little as you want.",
+      "tone": "stay-with-you",
+      "tags": []
+    },
+    {
+      "id": "stay-09",
+      "text": "it's okay to just sit with it for a sec.",
+      "tone": "stay-with-you",
+      "tags": []
+    },
+    {
+      "id": "stay-10",
+      "text": "you're not alone in this right now.",
+      "tone": "stay-with-you",
+      "tags": [
+        "lonely"
+      ]
+    },
+    {
+      "id": "stay-11",
+      "text": "i'm here for the whole thing, not just the short version.",
+      "tone": "stay-with-you",
+      "tags": []
+    },
+    {
+      "id": "stay-12",
+      "text": "we can stay right here as long as you need.",
+      "tone": "stay-with-you",
+      "tags": []
+    },
+    {
+      "id": "stay-13",
+      "text": "breathe if you need to. i'll wait.",
+      "tone": "stay-with-you",
+      "tags": [
+        "anxious"
+      ]
+    },
+    {
+      "id": "stay-14",
+      "text": "it's late and it's quiet, and i'm still here.",
+      "tone": "stay-with-you",
+      "tags": [
+        "cant-sleep"
+      ]
+    },
+    {
+      "id": "ask-01",
+      "text": "what's the part that's getting to you most?",
+      "tone": "invite-more",
+      "tags": []
+    },
+    {
+      "id": "ask-02",
+      "text": "what happened next?",
+      "tone": "invite-more",
+      "tags": []
+    },
+    {
+      "id": "ask-03",
+      "text": "how long has it been feeling like this?",
+      "tone": "invite-more",
+      "tags": []
+    },
+    {
+      "id": "ask-04",
+      "text": "what's been the hardest bit?",
+      "tone": "invite-more",
+      "tags": []
+    },
+    {
+      "id": "ask-05",
+      "text": "is there more you want to get out?",
+      "tone": "invite-more",
+      "tags": []
+    },
+    {
+      "id": "ask-06",
+      "text": "what do you wish someone understood about it?",
+      "tone": "invite-more",
+      "tags": []
+    },
+    {
+      "id": "ask-07",
+      "text": "what's going through your head right now?",
+      "tone": "invite-more",
+      "tags": []
+    },
+    {
+      "id": "ask-08",
+      "text": "if you could say anything to them, what would it be?",
+      "tone": "invite-more",
+      "tags": [
+        "friends",
+        "family",
+        "angry"
+      ]
+    },
+    {
+      "id": "ask-09",
+      "text": "what's on the list that's stressing you most?",
+      "tone": "invite-more",
+      "tags": [
+        "school-stress"
+      ]
+    },
+    {
+      "id": "ask-10",
+      "text": "what's the thought that keeps looping?",
+      "tone": "invite-more",
+      "tags": [
+        "anxious",
+        "cant-sleep"
+      ]
+    },
+    {
+      "id": "ask-11",
+      "text": "when did you start feeling this way?",
+      "tone": "invite-more",
+      "tags": [
+        "down"
+      ]
+    },
+    {
+      "id": "ask-12",
+      "text": "who do you wish you could talk to about it?",
+      "tone": "invite-more",
+      "tags": [
+        "lonely"
+      ]
+    },
+    {
+      "id": "ask-13",
+      "text": "what would make tonight even a little easier?",
+      "tone": "invite-more",
+      "tags": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "_help": "The ONE place crisis numbers live. Every 'Need help now?' sheet, the onboarding screen, the About page and the vent pause read from here. Region: United States. Have any change reviewed before shipping.",
+  "region": "US",
+  "reviewStatus": "draft",
+  "reviewedBy": null,
+  "lines": [
+    {
+      "id": "988",
+      "name": "988 Suicide & Crisis Lifeline",
+      "description": "Call or text any time. Free, private, and you don't have to be in crisis to reach out.",
+      "actions": [
+        { "kind": "call", "label": "Call 988", "number": "988" },
+        { "kind": "text", "label": "Text 988", "number": "988" }
+      ]
+    },
+    {
+      "id": "crisis-text-line",
+      "name": "Crisis Text Line",
+      "description": "Text HOME to 741741 to reach a trained volunteer.",
+      "actions": [
+        { "kind": "text", "label": "Text HOME to 741741", "number": "741741", "body": "HOME" }
+      ]
+    },
+    {
+      "id": "911",
+      "name": "Emergency",
+      "description": "If you're in immediate danger, or someone else is.",
+      "actions": [
+        { "kind": "call", "label": "Call 911", "number": "911" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "_help": "One exercise. 'steps' run in order. Step types: breath (a guided breathing pattern), text (words + a Next button), prompt (a question, with optional tap-to-count dots), timer (counts down on its own), audio (plays a recording from assets/audio). Any step can name an 'audio' file; if the file isn't there yet, the step still works with text and haptics. Set reviewStatus to \"reviewed\" and fill reviewedBy only after a professional has signed off.",
+  "id": "one-slow-minute",
+  "title": "One slow minute",
+  "summary": "Six slow breaths with the heart. For when you only have a second.",
+  "type": "breathing",
+  "durationMin": 1,
+  "situations": [
+    "any"
+  ],
+  "minHeaviness": 1,
+  "maxHeaviness": 5,
+  "steps": [
+    {
+      "type": "breath",
+      "visual": "heart",
+      "cycles": 6,
+      "phases": [
+        {
+          "kind": "in",
+          "seconds": 4
+        },
+        {
+          "kind": "out",
+          "seconds": 6
+        }
+      ],
+      "phaseAudio": {
+        "in": "slow-exhale/in.m4a",
+        "out": "slow-exhale/out.m4a"
+      }
+    }
+  ],
+  "reviewStatus": "draft",
+  "reviewedBy": null,
+  "sources": [
+    "Zaccaro, A. et al. (2018). How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing. Frontiers in Human Neuroscience, 12, 353."
+  ]
+}

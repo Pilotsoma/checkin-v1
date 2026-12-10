@@ -1,0 +1,68 @@
+{
+  "_help": "The chips on the 'What's it about?' screen. To add one, copy a block, give it a new id (lowercase-with-dashes), and write a short label and description. Exercises and vent replies refer to these ids in their 'situations' / 'tags' lists.",
+  "situations": [
+    {
+      "id": "school-stress",
+      "label": "School stress",
+      "description": "Tests, grades, too much due at once.",
+      "reviewStatus": "draft",
+      "reviewedBy": null
+    },
+    {
+      "id": "friends",
+      "label": "Friends",
+      "description": "Drama, distance, feeling left out.",
+      "reviewStatus": "draft",
+      "reviewedBy": null
+    },
+    {
+      "id": "family",
+      "label": "Family",
+      "description": "Fights, pressure, stuff at home.",
+      "reviewStatus": "draft",
+      "reviewedBy": null
+    },
+    {
+      "id": "anxious",
+      "label": "Feeling anxious",
+      "description": "Racing thoughts, tight chest, on edge.",
+      "reviewStatus": "draft",
+      "reviewedBy": null
+    },
+    {
+      "id": "down",
+      "label": "Feeling down",
+      "description": "Heavy, flat, or just not okay.",
+      "reviewStatus": "draft",
+      "reviewedBy": null
+    },
+    {
+      "id": "angry",
+      "label": "Angry",
+      "description": "Frustrated, fed up, about to snap.",
+      "reviewStatus": "draft",
+      "reviewedBy": null
+    },
+    {
+      "id": "cant-sleep",
+      "label": "Can't sleep",
+      "description": "Wired, tired, mind won't shut off.",
+      "reviewStatus": "draft",
+      "reviewedBy": null
+    },
+    {
+      "id": "lonely",
+      "label": "Lonely",
+      "description": "Like nobody really gets it.",
+      "reviewStatus": "draft",
+      "reviewedBy": null
+    },
+    {
+      "id": "something-else",
+      "label": "Something else",
+      "description": "Hard to name. That's okay.",
+      "reviewStatus": "draft",
+      "reviewedBy": null
+    }
+  ]
+}

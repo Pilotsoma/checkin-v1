@@ -1,0 +1,27 @@
+{
+  "_help": "One exercise. 'steps' run in order. Step types: breath (a guided breathing pattern), text (words + a Next button), prompt (a question, with optional tap-to-count dots), timer (counts down on its own), audio (plays a recording from assets/audio). Any step can name an 'audio' file; if the file isn't there yet, the step still works with text and haptics. Set reviewStatus to \"reviewed\" and fill reviewedBy only after a professional has signed off.",
+  "id": "music-calm-playlist",
+  "title": "Make a calm-down playlist",
+  "summary": "Pick three songs that bring you down a notch.",
+  "type": "music",
+  "durationMin": 5,
+  "situations": [
+    "down",
+    "lonely",
+    "school-stress",
+    "cant-sleep"
+  ],
+  "minHeaviness": 1,
+  "maxHeaviness": 3,
+  "hiddenInProduction": true,
+  "steps": [
+    {
+      "type": "text",
+      "title": "Make a calm-down playlist",
+      "body": "Placeholder. This exercise is waiting on content from our clinical advisors, so it only shows up in development builds."
+    }
+  ],
+  "reviewStatus": "draft",
+  "reviewedBy": null,
+  "sources": []
+}

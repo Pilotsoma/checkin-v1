@@ -1,0 +1,54 @@
+{
+  "_help": "One exercise. 'steps' run in order. Step types: breath (a guided breathing pattern), text (words + a Next button), prompt (a question, with optional tap-to-count dots), timer (counts down on its own), audio (plays a recording from assets/audio). Any step can name an 'audio' file; if the file isn't there yet, the step still works with text and haptics. Set reviewStatus to \"reviewed\" and fill reviewedBy only after a professional has signed off.",
+  "id": "feel-your-feet",
+  "title": "Feel your feet",
+  "summary": "Move your attention all the way down to your feet until the heat drops a little.",
+  "type": "grounding",
+  "durationMin": 2,
+  "situations": [
+    "angry",
+    "anxious",
+    "family",
+    "friends"
+  ],
+  "minHeaviness": 1,
+  "maxHeaviness": 5,
+  "steps": [
+    {
+      "type": "text",
+      "title": "Feel your feet",
+      "body": "Stand or sit with your feet flat on the floor. You don't have to calm down. Just move your attention somewhere else for a minute.",
+      "audio": "feel-your-feet/intro.m4a"
+    },
+    {
+      "type": "timer",
+      "title": "Press down",
+      "body": "Press your feet into the floor. Notice the weight, the pressure, the floor pushing back.",
+      "seconds": 20,
+      "audio": "feel-your-feet/press.m4a"
+    },
+    {
+      "type": "timer",
+      "title": "Toes",
+      "body": "Wiggle your toes. Notice your socks or shoes, warm or cool.",
+      "seconds": 20,
+      "audio": "feel-your-feet/toes.m4a"
+    },
+    {
+      "type": "timer",
+      "title": "Heels",
+      "body": "Rock gently onto your heels, then back to flat. Slowly.",
+      "seconds": 20,
+      "audio": "feel-your-feet/heels.m4a"
+    },
+    {
+      "type": "text",
+      "body": "Notice what's different, even if it's small. You can come back to your feet any time, anywhere, and nobody has to know."
+    }
+  ],
+  "reviewStatus": "draft",
+  "reviewedBy": null,
+  "sources": [
+    "Adapted from the 'Soles of the Feet' mindfulness practice (Singh, N. N. and colleagues). Adaptation to be reviewed by a professional."
+  ]
+}

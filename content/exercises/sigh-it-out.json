@@ -1,0 +1,50 @@
+{
+  "_help": "One exercise. 'steps' run in order. Step types: breath (a guided breathing pattern), text (words + a Next button), prompt (a question, with optional tap-to-count dots), timer (counts down on its own), audio (plays a recording from assets/audio). Any step can name an 'audio' file; if the file isn't there yet, the step still works with text and haptics. Set reviewStatus to \"reviewed\" and fill reviewedBy only after a professional has signed off.",
+  "id": "sigh-it-out",
+  "title": "Sigh it out",
+  "summary": "Two breaths in, one long breath out. The fastest way to take the edge off.",
+  "type": "breathing",
+  "durationMin": 1,
+  "situations": [
+    "anxious",
+    "school-stress",
+    "angry",
+    "cant-sleep"
+  ],
+  "minHeaviness": 1,
+  "maxHeaviness": 5,
+  "steps": [
+    {
+      "type": "text",
+      "title": "Sigh it out",
+      "body": "Breathe in through your nose, then sneak in one more little sip of air on top. Then let it all out slowly through your mouth, like a long sigh.",
+      "audio": "sigh-it-out/intro.m4a"
+    },
+    {
+      "type": "breath",
+      "visual": "heart",
+      "cycles": 6,
+      "phases": [
+        {
+          "kind": "in",
+          "seconds": 2.5
+        },
+        {
+          "kind": "in",
+          "seconds": 1,
+          "label": "one more sip"
+        },
+        {
+          "kind": "out",
+          "seconds": 6,
+          "label": "long sigh out"
+        }
+      ]
+    }
+  ],
+  "reviewStatus": "draft",
+  "reviewedBy": null,
+  "sources": [
+    "Balban, M. Y. et al. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. Cell Reports Medicine, 4(1), 100895. (cyclic sighing)"
+  ]
+}

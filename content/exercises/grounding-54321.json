@@ -1,0 +1,65 @@
+{
+  "_help": "One exercise. 'steps' run in order. Step types: breath (a guided breathing pattern), text (words + a Next button), prompt (a question, with optional tap-to-count dots), timer (counts down on its own), audio (plays a recording from assets/audio). Any step can name an 'audio' file; if the file isn't there yet, the step still works with text and haptics. Set reviewStatus to \"reviewed\" and fill reviewedBy only after a professional has signed off.",
+  "id": "grounding-54321",
+  "title": "Come back to the room",
+  "summary": "Notice 5 things you see, 4 you feel, 3 you hear, 2 you smell, 1 you taste.",
+  "type": "grounding",
+  "durationMin": 3,
+  "situations": [
+    "anxious",
+    "angry",
+    "down",
+    "lonely",
+    "something-else"
+  ],
+  "minHeaviness": 2,
+  "maxHeaviness": 5,
+  "steps": [
+    {
+      "type": "text",
+      "title": "Come back to the room",
+      "body": "When your head is somewhere loud, your senses can pull you back to right here. Take your time with each one. There's no wrong answer.",
+      "audio": "grounding-54321/intro.m4a"
+    },
+    {
+      "type": "prompt",
+      "title": "5 things you can see",
+      "body": "Look around. Anything counts: a light, a cup, a shadow on the wall.",
+      "count": 5,
+      "audio": "grounding-54321/see.m4a"
+    },
+    {
+      "type": "prompt",
+      "title": "4 things you can feel",
+      "body": "Your feet on the floor, your sleeve, the air, whatever you're sitting on.",
+      "count": 4,
+      "audio": "grounding-54321/feel.m4a"
+    },
+    {
+      "type": "prompt",
+      "title": "3 things you can hear",
+      "body": "Far away or close. A fan, a car, your own breathing.",
+      "count": 3,
+      "audio": "grounding-54321/hear.m4a"
+    },
+    {
+      "type": "prompt",
+      "title": "2 things you can smell",
+      "body": "If nothing comes, think of two smells you like.",
+      "count": 2,
+      "audio": "grounding-54321/smell.m4a"
+    },
+    {
+      "type": "prompt",
+      "title": "1 thing you can taste",
+      "body": "Or one thing you'd like to taste right now.",
+      "count": 1,
+      "audio": "grounding-54321/taste.m4a"
+    }
+  ],
+  "reviewStatus": "draft",
+  "reviewedBy": null,
+  "sources": [
+    "Widely used sensory grounding technique in anxiety and trauma-informed care. Primary source to be confirmed by a reviewing professional."
+  ]
+}

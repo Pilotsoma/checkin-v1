@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Check-In",
+    "slug": "check-in",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "checkin",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#F3F9FF",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "org.checkin.app"
+    },
+    "android": {
+      "package": "org.checkin.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#4BAEF2",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "Check-In",
+      "shortName": "Check-In",
+      "themeColor": "#4BAEF2",
+      "backgroundColor": "#F3F9FF"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-audio",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#4BAEF2",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 120,
+          "dark": {
+            "backgroundColor": "#0E1A2B",
+            "image": "./assets/images/splash-icon.png"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "_help": "One exercise. 'steps' run in order. Step types: breath (a guided breathing pattern), text (words + a Next button), prompt (a question, with optional tap-to-count dots), timer (counts down on its own), audio (plays a recording from assets/audio). Any step can name an 'audio' file; if the file isn't there yet, the step still works with text and haptics. Set reviewStatus to \"reviewed\" and fill reviewedBy only after a professional has signed off.",
+  "id": "box-breathing",
+  "title": "Breathe in a square",
+  "summary": "In, hold, out, hold. Four counts each. Steadies a racing body.",
+  "type": "breathing",
+  "durationMin": 2,
+  "situations": [
+    "anxious",
+    "school-stress",
+    "angry",
+    "something-else"
+  ],
+  "minHeaviness": 1,
+  "maxHeaviness": 5,
+  "steps": [
+    {
+      "type": "text",
+      "title": "Breathe in a square",
+      "body": "Get comfortable, however that looks. We'll breathe in for 4, hold for 4, out for 4, hold for 4. Just follow the dot.",
+      "audio": "box-breathing/intro.m4a"
+    },
+    {
+      "type": "breath",
+      "visual": "box",
+      "cycles": 7,
+      "phases": [
+        {
+          "kind": "in",
+          "seconds": 4
+        },
+        {
+          "kind": "hold",
+          "seconds": 4
+        },
+        {
+          "kind": "out",
+          "seconds": 4
+        },
+        {
+          "kind": "hold",
+          "seconds": 4
+        }
+      ],
+      "phaseAudio": {
+        "in": "box-breathing/in.m4a",
+        "hold": "box-breathing/hold.m4a",
+        "out": "box-breathing/out.m4a"
+      }
+    }
+  ],
+  "reviewStatus": "draft",
+  "reviewedBy": null,
+  "sources": [
+    "Balban, M. Y. et al. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. Cell Reports Medicine, 4(1), 100895."
+  ]
+}
