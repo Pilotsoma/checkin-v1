@@ -20,10 +20,12 @@ type Props = {
   selected: boolean;
   onToggle: () => void;
   hint?: string;
+  /** checkbox for multi-select (default), radio for pick-one */
+  role?: 'checkbox' | 'radio';
 };
 
 /** Multi-select chip. Selecting gives a small spring and a firmer border. */
-export function Chip({ label, selected, onToggle, hint }: Props) {
+export function Chip({ label, selected, onToggle, hint, role = 'checkbox' }: Props) {
   const t = useTheme();
   const s = useStyles(styles);
   const haptics = useHaptics();
@@ -50,7 +52,7 @@ export function Chip({ label, selected, onToggle, hint }: Props) {
   return (
     <Animated.View style={bumpStyle}>
       <PressableScale
-        accessibilityRole="checkbox"
+        accessibilityRole={role}
         accessibilityState={{ checked: selected }}
         accessibilityLabel={label}
         accessibilityHint={hint}

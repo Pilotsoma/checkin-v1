@@ -1,10 +1,3 @@
-import { Screen } from '@/components/Screen';
-import { Text } from '@/components/Text';
+import { TherapyScreen } from '@/features/therapy/TherapyScreen';
 
-export default function Placeholder() {
-  return (
-    <Screen back>
-      <Text variant="title">therapy</Text>
-    </Screen>
-  );
-}
+export default TherapyScreen;

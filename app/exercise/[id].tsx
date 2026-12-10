@@ -1,10 +1,8 @@
-import { Screen } from '@/components/Screen';
-import { Text } from '@/components/Text';
+import { useLocalSearchParams } from 'expo-router';
 
-export default function Placeholder() {
-  return (
-    <Screen back>
-      <Text variant="title">exercise</Text>
-    </Screen>
-  );
+import { ExercisePlayer } from '@/features/exercise-player/ExercisePlayer';
+
+export default function ExerciseRoute() {
+  const { id } = useLocalSearchParams<{ id: string }>();
+  return <ExercisePlayer id={id ?? ''} />;
 }

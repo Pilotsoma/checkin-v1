@@ -144,7 +144,10 @@
     "countA11y": "{n} of {total} noticed",
     "tapToCount": "Tap when you notice one",
     "paused": "Paused",
-    "voiceMissing": "Voice guide coming soon."
+    "voiceMissing": "Voice guide coming soon.",
+    "secondsA11y": "{n} seconds left",
+    "notFound": "That exercise isn't here anymore.",
+    "progressA11y": "Part {n} of {total}"
   },
   "complete": {
     "title": "Nice.",
