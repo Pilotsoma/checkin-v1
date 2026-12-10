@@ -23,6 +23,8 @@ type Props = {
   /** pinned under the content: the screen's one primary action */
   footer?: ReactNode;
   contentStyle?: StyleProp<ViewStyle>;
+  /** let a background drawn behind the screen show through */
+  transparent?: boolean;
 };
 
 export function Screen({
@@ -34,6 +36,7 @@ export function Screen({
   scroll = true,
   footer,
   contentStyle,
+  transparent,
 }: Props) {
   const t = useTheme();
   const s = useStyles(styles);
@@ -47,7 +50,7 @@ export function Screen({
 
   return (
     <KeyboardAvoidingView
-      style={[s.root, { paddingTop: insets.top }]}
+      style={[s.root, transparent && s.clear, { paddingTop: insets.top }]}
       behavior={Platform.OS === 'ios' ? 'padding' : undefined}
     >
       <View style={s.header}>
@@ -72,7 +75,7 @@ export function Screen({
         <View style={[s.flex, s.fixedContent]}>{body}</View>
       )}
       {footer ? (
-        <View style={[s.footer, { paddingBottom: insets.bottom + t.spacing.md }]}>
+        <View style={[s.footer, transparent && s.clear, { paddingBottom: insets.bottom + t.spacing.md }]}>
           <View style={s.footerInner}>{footer}</View>
         </View>
       ) : (
@@ -86,6 +89,7 @@ const styles = (t: Theme) =>
   StyleSheet.create({
     root: { flex: 1, backgroundColor: t.colors.bg },
     flex: { flex: 1 },
+    clear: { backgroundColor: 'transparent' },
     header: { paddingHorizontal: t.spacing.screen - t.spacing.sm, paddingTop: t.spacing.xs },
     headerInner: {
       width: '100%',

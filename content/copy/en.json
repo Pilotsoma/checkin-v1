@@ -2,7 +2,8 @@
   "_help": "Every word of the app's interface lives here. Edit the text on the right side of the colon. Keep {name}-style placeholders exactly as they are.",
   "app": {
     "name": "Check-In",
-    "tagline": "A quiet place to check in with yourself."
+    "tagline": "A quiet place to check in with yourself.",
+    "heartA11y": "The Check-In heart"
   },
   "common": {
     "back": "Back",

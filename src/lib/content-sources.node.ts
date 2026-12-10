@@ -1,4 +1,3 @@
-/// <reference types="node" />
 /* Node/Jest version of content-sources.ts: reads the same folders from disk. */
 import fs from 'fs';
 import path from 'path';

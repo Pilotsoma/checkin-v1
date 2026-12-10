@@ -10,8 +10,11 @@ import { Text } from './Text';
 type Props = {
   label: string;
   onPress: () => void;
-  /** primary: the one main action on a screen. secondary: outlined. quiet: text only. */
-  variant?: 'primary' | 'secondary' | 'quiet';
+  /**
+   * primary: the one main action on a screen. secondary: outlined. quiet: text only.
+   * inverse: navy pill, for the rare primary action that sits on the sky-blue field.
+   */
+  variant?: 'primary' | 'secondary' | 'quiet' | 'inverse';
   icon?: ComponentType<LucideProps>;
   disabled?: boolean;
   accessibilityHint?: string;
@@ -35,7 +38,7 @@ export function Button({
   const t = useTheme();
   const s = useStyles(styles);
   const haptics = useHaptics();
-  const fg = variant === 'primary' ? t.colors.onAccent : t.colors.text;
+  const fg = variant === 'primary' ? t.colors.onAccent : variant === 'inverse' ? t.palette.cloud : t.colors.text;
 
   return (
     <PressableScale
@@ -72,6 +75,7 @@ const styles = (t: Theme) =>
     },
     row: { flexDirection: 'row', alignItems: 'center', gap: t.spacing.xs },
     primary: { backgroundColor: t.colors.accent },
+    inverse: { backgroundColor: t.palette.ink },
     secondary: {
       backgroundColor: 'transparent',
       borderWidth: t.borderWidth.strong,
@@ -80,7 +84,6 @@ const styles = (t: Theme) =>
     quiet: {
       backgroundColor: 'transparent',
       paddingHorizontal: t.spacing.sm,
-      minHeight: t.hitTarget,
     },
     block: { alignSelf: 'stretch' },
     disabled: { opacity: 0.45 },
