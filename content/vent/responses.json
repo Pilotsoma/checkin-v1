@@ -79,59 +79,43 @@
       "id": "ack-13",
       "text": "too much due at once is genuinely brutal.",
       "tone": "acknowledge",
-      "tags": [
-        "school-stress"
-      ]
+      "tags": ["school-stress"]
     },
     {
       "id": "ack-14",
       "text": "grades can feel like they're about your whole future. that's a lot of weight.",
       "tone": "acknowledge",
-      "tags": [
-        "school-stress"
-      ]
+      "tags": ["school-stress"]
     },
     {
       "id": "ack-15",
       "text": "friend stuff hits different. it gets under your skin.",
       "tone": "acknowledge",
-      "tags": [
-        "friends"
-      ]
+      "tags": ["friends"]
     },
     {
       "id": "ack-16",
       "text": "being left out stings, even when you try to shrug it off.",
       "tone": "acknowledge",
-      "tags": [
-        "friends",
-        "lonely"
-      ]
+      "tags": ["friends", "lonely"]
     },
     {
       "id": "ack-17",
       "text": "home stuff is hard because you can't just leave it.",
       "tone": "acknowledge",
-      "tags": [
-        "family"
-      ]
+      "tags": ["family"]
     },
     {
       "id": "ack-18",
       "text": "that sounds like a lot of pressure coming from people who matter to you.",
       "tone": "acknowledge",
-      "tags": [
-        "family"
-      ]
+      "tags": ["family"]
     },
     {
       "id": "ack-19",
       "text": "that wired, can't-switch-off feeling is the worst.",
       "tone": "acknowledge",
-      "tags": [
-        "cant-sleep",
-        "anxious"
-      ]
+      "tags": ["cant-sleep", "anxious"]
     },
     {
       "id": "val-01",
@@ -203,68 +187,49 @@
       "id": "val-12",
       "text": "it's okay to be mad about that.",
       "tone": "validate",
-      "tags": [
-        "angry"
-      ]
+      "tags": ["angry"]
     },
     {
       "id": "val-13",
       "text": "being angry about that is fair.",
       "tone": "validate",
-      "tags": [
-        "angry",
-        "family",
-        "friends"
-      ]
+      "tags": ["angry", "family", "friends"]
     },
     {
       "id": "val-14",
       "text": "a racing brain isn't a character flaw. it's just loud right now.",
       "tone": "validate",
-      "tags": [
-        "anxious"
-      ]
+      "tags": ["anxious"]
     },
     {
       "id": "val-15",
       "text": "feeling flat like that is real, even if you can't explain why.",
       "tone": "validate",
-      "tags": [
-        "down"
-      ]
+      "tags": ["down"]
     },
     {
       "id": "val-16",
       "text": "wanting someone to actually get it isn't too much to ask.",
       "tone": "validate",
-      "tags": [
-        "lonely"
-      ]
+      "tags": ["lonely"]
     },
     {
       "id": "val-17",
       "text": "you can love people and still be really frustrated with them.",
       "tone": "validate",
-      "tags": [
-        "family",
-        "friends"
-      ]
+      "tags": ["family", "friends"]
     },
     {
       "id": "val-18",
       "text": "one bad grade doesn't get to decide who you are.",
       "tone": "validate",
-      "tags": [
-        "school-stress"
-      ]
+      "tags": ["school-stress"]
     },
     {
       "id": "val-19",
       "text": "it's hard to sleep when your mind won't let anything go.",
       "tone": "validate",
-      "tags": [
-        "cant-sleep"
-      ]
+      "tags": ["cant-sleep"]
     },
     {
       "id": "stay-01",
@@ -324,9 +289,7 @@
       "id": "stay-10",
       "text": "you're not alone in this right now.",
       "tone": "stay-with-you",
-      "tags": [
-        "lonely"
-      ]
+      "tags": ["lonely"]
     },
     {
       "id": "stay-11",
@@ -344,17 +307,13 @@
       "id": "stay-13",
       "text": "breathe if you need to. i'll wait.",
       "tone": "stay-with-you",
-      "tags": [
-        "anxious"
-      ]
+      "tags": ["anxious"]
     },
     {
       "id": "stay-14",
       "text": "it's late and it's quiet, and i'm still here.",
       "tone": "stay-with-you",
-      "tags": [
-        "cant-sleep"
-      ]
+      "tags": ["cant-sleep"]
     },
     {
       "id": "ask-01",
@@ -402,44 +361,31 @@
       "id": "ask-08",
       "text": "if you could say anything to them, what would it be?",
       "tone": "invite-more",
-      "tags": [
-        "friends",
-        "family",
-        "angry"
-      ]
+      "tags": ["friends", "family", "angry"]
     },
     {
       "id": "ask-09",
       "text": "what's on the list that's stressing you most?",
       "tone": "invite-more",
-      "tags": [
-        "school-stress"
-      ]
+      "tags": ["school-stress"]
     },
     {
       "id": "ask-10",
       "text": "what's the thought that keeps looping?",
       "tone": "invite-more",
-      "tags": [
-        "anxious",
-        "cant-sleep"
-      ]
+      "tags": ["anxious", "cant-sleep"]
     },
     {
       "id": "ask-11",
       "text": "when did you start feeling this way?",
       "tone": "invite-more",
-      "tags": [
-        "down"
-      ]
+      "tags": ["down"]
     },
     {
       "id": "ask-12",
       "text": "who do you wish you could talk to about it?",
       "tone": "invite-more",
-      "tags": [
-        "lonely"
-      ]
+      "tags": ["lonely"]
     },
     {
       "id": "ask-13",

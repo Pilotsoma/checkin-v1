@@ -5,12 +5,7 @@
   "summary": "Two breaths in, one long breath out. The fastest way to take the edge off.",
   "type": "breathing",
   "durationMin": 1,
-  "situations": [
-    "anxious",
-    "school-stress",
-    "angry",
-    "cant-sleep"
-  ],
+  "situations": ["anxious", "school-stress", "angry", "cant-sleep"],
   "minHeaviness": 1,
   "maxHeaviness": 5,
   "steps": [

@@ -6,11 +6,7 @@
   "type": "thinking",
   "approach": "DBT",
   "durationMin": 5,
-  "situations": [
-    "angry",
-    "down",
-    "family"
-  ],
+  "situations": ["angry", "down", "family"],
   "minHeaviness": 2,
   "maxHeaviness": 4,
   "hiddenInProduction": true,

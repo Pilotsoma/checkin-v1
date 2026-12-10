@@ -5,12 +5,7 @@
   "summary": "In, hold, out, hold. Four counts each. Steadies a racing body.",
   "type": "breathing",
   "durationMin": 2,
-  "situations": [
-    "anxious",
-    "school-stress",
-    "angry",
-    "something-else"
-  ],
+  "situations": ["anxious", "school-stress", "angry", "something-else"],
   "minHeaviness": 1,
   "maxHeaviness": 5,
   "steps": [

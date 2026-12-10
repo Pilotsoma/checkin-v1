@@ -17,17 +17,13 @@
       "id": "crisis-text-line",
       "name": "Crisis Text Line",
       "description": "Text HOME to 741741 to reach a trained volunteer.",
-      "actions": [
-        { "kind": "text", "label": "Text HOME to 741741", "number": "741741", "body": "HOME" }
-      ]
+      "actions": [{ "kind": "text", "label": "Text HOME to 741741", "number": "741741", "body": "HOME" }]
     },
     {
       "id": "911",
       "name": "Emergency",
       "description": "If you're in immediate danger, or someone else is.",
-      "actions": [
-        { "kind": "call", "label": "Call 911", "number": "911" }
-      ]
+      "actions": [{ "kind": "call", "label": "Call 911", "number": "911" }]
     }
   ]
 }

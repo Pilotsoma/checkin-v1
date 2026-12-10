@@ -6,12 +6,7 @@
   "type": "thinking",
   "approach": "CBT",
   "durationMin": 5,
-  "situations": [
-    "anxious",
-    "school-stress",
-    "friends",
-    "down"
-  ],
+  "situations": ["anxious", "school-stress", "friends", "down"],
   "minHeaviness": 1,
   "maxHeaviness": 3,
   "hiddenInProduction": true,

@@ -5,12 +5,7 @@
   "summary": "No skill needed. Shapes and scribbles count.",
   "type": "art",
   "durationMin": 5,
-  "situations": [
-    "down",
-    "angry",
-    "family",
-    "friends"
-  ],
+  "situations": ["down", "angry", "family", "friends"],
   "minHeaviness": 1,
   "maxHeaviness": 4,
   "hiddenInProduction": true,

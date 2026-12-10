@@ -5,14 +5,7 @@
   "summary": "Breathe in for 4, out for 6. A longer exhale tells your body it can settle.",
   "type": "breathing",
   "durationMin": 2,
-  "situations": [
-    "anxious",
-    "cant-sleep",
-    "down",
-    "angry",
-    "lonely",
-    "something-else"
-  ],
+  "situations": ["anxious", "cant-sleep", "down", "angry", "lonely", "something-else"],
   "minHeaviness": 1,
   "maxHeaviness": 5,
   "steps": [

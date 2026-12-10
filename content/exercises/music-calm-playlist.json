@@ -5,12 +5,7 @@
   "summary": "Pick three songs that bring you down a notch.",
   "type": "music",
   "durationMin": 5,
-  "situations": [
-    "down",
-    "lonely",
-    "school-stress",
-    "cant-sleep"
-  ],
+  "situations": ["down", "lonely", "school-stress", "cant-sleep"],
   "minHeaviness": 1,
   "maxHeaviness": 3,
   "hiddenInProduction": true,

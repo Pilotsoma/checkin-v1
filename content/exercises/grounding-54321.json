@@ -5,13 +5,7 @@
   "summary": "Notice 5 things you see, 4 you feel, 3 you hear, 2 you smell, 1 you taste.",
   "type": "grounding",
   "durationMin": 3,
-  "situations": [
-    "anxious",
-    "angry",
-    "down",
-    "lonely",
-    "something-else"
-  ],
+  "situations": ["anxious", "angry", "down", "lonely", "something-else"],
   "minHeaviness": 2,
   "maxHeaviness": 5,
   "steps": [

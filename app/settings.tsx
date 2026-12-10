@@ -1,10 +1,3 @@
-import { Screen } from '@/components/Screen';
-import { Text } from '@/components/Text';
+import { SettingsScreen } from '@/features/settings/SettingsScreen';
 
-export default function Placeholder() {
-  return (
-    <Screen back>
-      <Text variant="title">settings</Text>
-    </Screen>
-  );
-}
+export default SettingsScreen;

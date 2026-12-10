@@ -5,12 +5,7 @@
   "summary": "Move your attention all the way down to your feet until the heat drops a little.",
   "type": "grounding",
   "durationMin": 2,
-  "situations": [
-    "angry",
-    "anxious",
-    "family",
-    "friends"
-  ],
+  "situations": ["angry", "anxious", "family", "friends"],
   "minHeaviness": 1,
   "maxHeaviness": 5,
   "steps": [

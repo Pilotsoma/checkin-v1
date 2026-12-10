@@ -5,9 +5,7 @@
   "summary": "Six slow breaths with the heart. For when you only have a second.",
   "type": "breathing",
   "durationMin": 1,
-  "situations": [
-    "any"
-  ],
+  "situations": ["any"],
   "minHeaviness": 1,
   "maxHeaviness": 5,
   "steps": [

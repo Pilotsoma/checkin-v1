@@ -38,7 +38,12 @@ export function Button({
   const t = useTheme();
   const s = useStyles(styles);
   const haptics = useHaptics();
-  const fg = variant === 'primary' ? t.colors.onAccent : variant === 'inverse' ? t.palette.cloud : t.colors.text;
+  const fg =
+    variant === 'primary' || (variant === 'inverse' && t.scheme === 'dark')
+      ? t.colors.onAccent
+      : variant === 'inverse'
+        ? t.palette.cloud
+        : t.colors.text;
 
   return (
     <PressableScale
@@ -75,7 +80,7 @@ const styles = (t: Theme) =>
     },
     row: { flexDirection: 'row', alignItems: 'center', gap: t.spacing.xs },
     primary: { backgroundColor: t.colors.accent },
-    inverse: { backgroundColor: t.palette.ink },
+    inverse: { backgroundColor: t.scheme === 'dark' ? t.palette.nightText : t.palette.ink },
     secondary: {
       backgroundColor: 'transparent',
       borderWidth: t.borderWidth.strong,
