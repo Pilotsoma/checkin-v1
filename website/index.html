@@ -6,7 +6,7 @@
     <title>Check-In</title>
     <meta
       name="claude:search"
-      content="The website of Check-In, a student-run group working on teen mental health. A sky-blue landing page with a large white heart logo, who we are, what we do and a meet-the-team grid, plus pages for new members and contact details. A club or nonprofit landing page."
+      content="The website of Check-In, a student-run group working on teen mental health. A sky-blue landing page with a large white heart logo, who we are, a meet-the-team list and what we do, plus pages for new members and contact details. A club or nonprofit landing page."
     />
     <meta
       name="description"
@@ -72,102 +72,79 @@
       <section class="band" id="who" aria-labelledby="who-title">
         <div class="wrap">
           <div class="who-grid">
+            <h2 id="who-title">Who we are</h2>
             <div class="who-text">
-              <h2 id="who-title">Who we are</h2>
               <p>
                 We are an organized passion project called Check-In, made up of students from grades 6–12 who are
                 interested in finding solutions for teens struggling with mental health issues.
               </p>
               <p>We work primarily on building mental health awareness among students and decreasing stigma.</p>
             </div>
-            <figure class="grades">
-              <ol aria-label="Grades">
-                <li>
-                  <div class="marker">
-                    <svg class="heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg><span>6</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="marker">
-                    <svg class="heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg><span>7</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="marker">
-                    <svg class="heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg><span>8</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="marker">
-                    <svg class="heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg><span>9</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="marker">
-                    <svg class="heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg><span>10</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="marker">
-                    <svg class="heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg><span>11</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="marker">
-                    <svg class="heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg><span>12</span>
-                  </div>
-                </li>
-              </ol>
-              <figcaption>Every member is a student in grades 6 through 12.</figcaption>
-            </figure>
           </div>
 
           <div class="team" id="team">
             <div class="team-head">
               <h2>Meet the team</h2>
-              <p class="muted">Our management team. Photos and short bios are on the way.</p>
+              <p class="muted">The students who run Check-In.</p>
             </div>
-            <!-- To add someone, replace one placeholder <li class="member"> below with this,
-             and put their photo (square, about 800 x 800) in img/team/.
-        <li class="member">
-          <img class="photo" src="img/team/first-name.jpg" alt="First name" width="800" height="800">
-          <h3>First name</h3>
-          <p class="role">Their role</p>
-          <p>Two or three sentences about them.</p>
-        </li>
-        -->
+            <!-- To add a headshot: put the photo (square, about 800 x 800) in img/team/, then in that person's
+             card add "with-photo" to the class and swap the <div class="marker" ...> block for
+             <img class="photo" src="img/team/first-name.jpg" alt="First and last name" width="800" height="800" />
+             To add someone new: copy a whole <li class="member"> ... </li> card and change the words. -->
             <ul class="members">
               <li class="member">
-                <div class="photo">
-                  <svg class="heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg>
+                <div class="marker" aria-hidden="true">
+                  <svg class="heart" viewBox="0 0 80 75"><use href="#heart" /></svg><span>AJ</span>
                 </div>
-                <h3>Team member</h3>
-                <p class="role">Management team</p>
-                <p class="muted">Photo and bio coming soon.</p>
+                <div>
+                  <h3>Aishani Jain</h3>
+                  <p class="role">President</p>
+                </div>
               </li>
               <li class="member">
-                <div class="photo">
-                  <svg class="heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg>
+                <div class="marker" aria-hidden="true">
+                  <svg class="heart" viewBox="0 0 80 75"><use href="#heart" /></svg><span>AS</span>
                 </div>
-                <h3>Team member</h3>
-                <p class="role">Management team</p>
-                <p class="muted">Photo and bio coming soon.</p>
+                <div>
+                  <h3>Arisha Shaikh</h3>
+                  <p class="role">Vice President</p>
+                </div>
               </li>
               <li class="member">
-                <div class="photo">
-                  <svg class="heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg>
+                <div class="marker" aria-hidden="true">
+                  <svg class="heart" viewBox="0 0 80 75"><use href="#heart" /></svg><span>HT</span>
                 </div>
-                <h3>Team member</h3>
-                <p class="role">Management team</p>
-                <p class="muted">Photo and bio coming soon.</p>
+                <div>
+                  <h3>Hasitha Tella</h3>
+                  <p class="role">Secretary</p>
+                </div>
               </li>
               <li class="member">
-                <div class="photo">
-                  <svg class="heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg>
+                <div class="marker" aria-hidden="true">
+                  <svg class="heart" viewBox="0 0 80 75"><use href="#heart" /></svg><span>TG</span>
                 </div>
-                <h3>Team member</h3>
-                <p class="role">Management team</p>
-                <p class="muted">Photo and bio coming soon.</p>
+                <div>
+                  <h3>Tanu Sree Gujjula</h3>
+                  <p class="role">Tech Chief</p>
+                </div>
+              </li>
+              <li class="member">
+                <div class="marker" aria-hidden="true">
+                  <svg class="heart" viewBox="0 0 80 75"><use href="#heart" /></svg><span>IG</span>
+                </div>
+                <div>
+                  <h3>Ishita Goyal</h3>
+                  <p class="role">A.J.H. Advocate</p>
+                </div>
+              </li>
+              <li class="member">
+                <div class="marker" aria-hidden="true">
+                  <svg class="heart" viewBox="0 0 80 75"><use href="#heart" /></svg><span>TC</span>
+                </div>
+                <div>
+                  <h3>Tvisha Chaddha</h3>
+                  <p class="role">Goal Supervisor</p>
+                </div>
               </li>
             </ul>
           </div>

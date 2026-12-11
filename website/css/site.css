@@ -1,6 +1,6 @@
 /* VOICE   occasion: a calm student group with one loud line
    IDEA    the group chat icon grown into a poster: the white heart on a sky-blue field
-   PICTURE the big Check-In heart in the hero, drawn in once; small hearts reused as markers for grades and steps
+   PICTURE the big Check-In heart in the hero, drawn in once; small hearts reused as markers for the team, the meeting and the steps
    COLOUR  sky #4BAEF2 field, white ground, navy ink #12233A, pale sky #DCEEFD; deep night blues in dark
    TYPE    Fraunces Soft (display) + Figtree (text), the same pair as the app
    LAYOUT  laptop: headline across the top, words left and heart right beneath it; phone: headline, heart, words, buttons */
@@ -403,41 +403,20 @@ h3 {
   }
 }
 
-/* Home: who we are */
+/* Home: who we are, meet the team */
 .who-grid {
   display: grid;
-  gap: clamp(32px, 5vw, 72px);
+  gap: 18px 48px;
 }
 .who-text {
   display: grid;
   gap: 18px;
-  align-content: start;
-  max-width: 38rem;
-}
-.grades {
-  margin: 0;
-  background: var(--tint);
-  border-radius: 28px;
-  padding: clamp(24px, 4vw, 40px);
-  display: grid;
-  gap: 20px;
-  align-content: center;
-}
-.grades ol {
-  list-style: none;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: clamp(4px, 1vw, 10px);
-}
-.grades figcaption {
-  font-weight: 600;
-  font-size: 1rem;
+  max-width: 44rem;
+  font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
 }
 @media (min-width: 900px) {
   .who-grid {
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-    align-items: center;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   }
 }
 
@@ -455,37 +434,29 @@ h3 {
   padding: 0;
   display: grid;
   gap: clamp(12px, 2vw, 20px);
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (min-width: 560px) {
+  .members {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 @media (min-width: 900px) {
   .members {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 .member {
   display: grid;
-  gap: 4px;
-  align-content: start;
-  padding: 12px 12px 20px;
+  grid-template-columns: 60px minmax(0, 1fr);
+  gap: 18px;
+  align-items: center;
+  padding: 18px 20px;
   border: 1px solid var(--line);
   border-radius: 24px;
   background: var(--surface);
 }
-.member > :not(.photo) {
-  padding-inline: 6px;
-}
-.photo {
-  width: 100%;
-  aspect-ratio: 1;
-  object-fit: cover;
-  border-radius: 16px;
-  background: var(--tint);
-  display: grid;
-  place-items: center;
-  margin-bottom: 12px;
-}
-.photo .heart {
-  width: 34%;
+.member .marker span {
+  font-size: 1.0625rem;
 }
 .member h3 {
   font-size: 1.125rem;
@@ -495,9 +466,21 @@ h3 {
   font-weight: 600;
   font-size: 0.9375rem;
 }
-.member p:last-child {
-  font-size: 0.9375rem;
-  margin-top: 6px;
+/* A card with a headshot: photo on top, words below. */
+.member.with-photo {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  padding: 12px 12px 18px;
+}
+.member.with-photo > div {
+  padding-inline: 6px;
+}
+.photo {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 16px;
+  background: var(--tint);
 }
 
 /* Home: what we do */

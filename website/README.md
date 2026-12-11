@@ -27,14 +27,14 @@ Open the file in any text editor, change the words between the tags, and save.
 has the button to paste in; put the form's link where it says `PASTE-THE-FORM-LINK-HERE`,
 then delete the `<p class="pending">` line under it.
 
-**Add a team member.** In `index.html`, search for `To add someone`. Copy the block in
-that comment over one of the four placeholder cards (`<li class="member">` with
-"Team member" in it), and fill in the name, role and bio. Put the photo in `img/team/`
-(square, about 800 × 800) and use its file name in `src="img/team/..."`. Delete any
-placeholder cards you don't need.
+**Add headshots or team members.** In `index.html`, search for `To add a headshot`. Put
+the photo in `img/team/` (square, about 800 × 800). In that person's card, add
+`with-photo` to the class (`<li class="member with-photo">`) and swap the heart with
+their initials for the `<img ...>` line from the comment, using the photo's file name.
+To add someone new, copy a whole card (`<li class="member">` to `</li>`) and change the
+name, role and initials.
 
-Before posting anyone's photo or bio, get their OK, and a parent's OK if they're under 18.
-First names only is a safer choice for a public site.
+Before posting anyone's photo, get their OK, and a parent's OK if they're under 18.
 
 **Change the logo.** Replace `img/logo.svg` (used in the header, the footer and the
 browser tab) and `img/apple-touch-icon.png` (the icon when someone saves the site to a
