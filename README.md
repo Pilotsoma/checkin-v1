@@ -207,6 +207,7 @@ src/theme/        colors, type, spacing, motion (design tokens)
 src/lib/          content loading and validation, matching, crisis detection, storage
 content/          everything the app says (see above)
 assets/           fonts, icons, audio
+website/          the organization's website (plain HTML, see website/README.md)
 ```
 
 ## Notes

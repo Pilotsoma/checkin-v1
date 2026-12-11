@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Check-In new members</title>
+    <meta
+      name="claude:search"
+      content="The website of Check-In, a student-run group working on teen mental health. A sky-blue landing page with a large white heart logo, who we are, what we do and a meet-the-team grid, plus pages for new members and contact details. A club or nonprofit landing page."
+    />
+    <meta
+      name="description"
+      content="How to join Check-In: fill out the member form, join our Remind, and join our WhatsApp group."
+    />
+    <meta name="theme-color" content="#4BAEF2" />
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+    <link rel="preload" href="fonts/fraunces-soft-600.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/site.css" />
+    <script src="js/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+      <symbol id="heart" viewBox="10 12 80 75">
+        <path
+          d="M50 82.5 C48.3 82.5 14 62 14 37 C14 24 23.5 16 34 16 C41.5 16 47 20.5 50 26.5 C53 20.5 58.5 16 66 16 C76.5 16 86 24 86 37 C86 62 51.7 82.5 50 82.5 Z"
+        />
+      </symbol>
+    </svg>
+
+    <header class="band head">
+      <div class="top">
+        <a class="brand" href="index.html"
+          ><img src="img/logo.svg" alt="" width="40" height="40" /><span>Check-In</span></a
+        >
+        <nav class="nav" aria-label="Main">
+          <a href="index.html#who">Who we are</a>
+          <a href="index.html#what">What we do</a>
+          <a href="join.html" aria-current="page">New members</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <a class="help-btn" href="#help" data-help>Need help now?</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="band page-head" aria-labelledby="page-title">
+        <div class="wrap page-grid">
+          <div>
+            <h1 id="page-title">New member information</h1>
+            <p class="lead">All new members fill out the form below and join our Remind.</p>
+          </div>
+          <svg class="page-heart heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg>
+        </div>
+      </section>
+
+      <section class="band">
+        <div class="wrap">
+          <ol class="steps">
+            <li class="step">
+              <div class="marker">
+                <svg class="heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg><span>1</span>
+              </div>
+              <div class="step-body">
+                <h2>Fill out the member form</h2>
+                <p>Every new member starts here.</p>
+                <!-- FORM LINK: when it's ready, replace the <p class="pending"> line below with
+            <a class="btn" href="PASTE-THE-FORM-LINK-HERE" target="_blank" rel="noopener">Open the member form</a>
+            -->
+                <p class="pending">The form link will be posted here soon.</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="marker">
+                <svg class="heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg><span>2</span>
+              </div>
+              <div class="step-body">
+                <h2>Join our Remind</h2>
+                <p>In the Remind app, join a class with our class code.</p>
+                <div class="ticket">
+                  <div><small>Class code</small><strong id="remind-code">check-in26</strong></div>
+                  <button class="btn small" type="button" data-copy="check-in26" data-select="remind-code" hidden>
+                    Copy code
+                  </button>
+                </div>
+              </div>
+            </li>
+            <li class="step">
+              <div class="marker">
+                <svg class="heart" viewBox="0 0 80 75" aria-hidden="true"><use href="#heart" /></svg><span>3</span>
+              </div>
+              <div class="step-body">
+                <h2>Join our WhatsApp group</h2>
+                <p>The invite opens in WhatsApp.</p>
+                <a class="btn" href="https://chat.whatsapp.com/CM15ZqK96Mt8tFv86iCN5f" target="_blank" rel="noopener"
+                  >Join the WhatsApp group</a
+                >
+              </div>
+            </li>
+          </ol>
+          <p class="after">
+            Questions first? Email us at <a href="mailto:withlove.checkin@gmail.com">withlove.checkin@gmail.com</a>, or
+            see <a href="contact.html">every way to reach us</a>.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="band foot">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="index.html"
+              ><img src="img/logo.svg" alt="" width="40" height="40" /><span>Check-In</span></a
+            >
+            <p class="muted">Students in grades 6–12, dedicated to helping solve the mental health crisis in teens.</p>
+          </div>
+          <div>
+            <h2>Contact</h2>
+            <ul>
+              <li><a href="mailto:withlove.checkin@gmail.com">withlove.checkin@gmail.com</a></li>
+              <li>
+                <a href="https://www.instagram.com/withlove.checkin/" target="_blank" rel="noopener"
+                  >Instagram @withlove.checkin</a
+                >
+              </li>
+              <li>
+                <a href="https://www.tiktok.com/@withlove.checkin" target="_blank" rel="noopener"
+                  >TikTok @withlove.checkin</a
+                >
+              </li>
+              <li><a href="join.html">New member information</a></li>
+            </ul>
+          </div>
+          <div id="help">
+            <h2>Need help now?</h2>
+            <!-- Crisis lines. The same three are in every page's footer: change all three pages together.
+             They match content/safety/resources.json in the app. -->
+            <div class="lines" id="help-lines">
+              <div class="line">
+                <h3>988 Suicide &amp; Crisis Lifeline</h3>
+                <p>Call or text any time. Free, private, and you don’t have to be in crisis to reach out.</p>
+                <p class="acts"><a href="tel:988">Call 988</a><a href="sms:988">Text 988</a></p>
+              </div>
+              <div class="line">
+                <h3>Crisis Text Line</h3>
+                <p>Text HOME to 741741 to reach a trained volunteer.</p>
+                <p class="acts"><a href="sms:741741?&amp;body=HOME">Text HOME to 741741</a></p>
+              </div>
+              <div class="line">
+                <h3>Emergency</h3>
+                <p>If you’re in immediate danger, or someone else is.</p>
+                <p class="acts"><a href="tel:911">Call 911</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="fine">Check-In is run by students. It isn’t therapy, counseling, or an emergency service.</p>
+      </div>
+    </footer>
+
+    <dialog class="dialog" id="help-dialog" aria-labelledby="help-title">
+      <div class="dialog-top">
+        <h2 id="help-title">Need help now?</h2>
+        <button class="btn ghost small" type="button" data-close>Close</button>
+      </div>
+      <p class="muted">You don’t have to wait for a meeting.</p>
+    </dialog>
+  </body>
+</html>
